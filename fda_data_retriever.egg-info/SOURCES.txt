@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+fda_data_retriever.egg-info/PKG-INFO
+fda_data_retriever.egg-info/SOURCES.txt
+fda_data_retriever.egg-info/dependency_links.txt
+fda_data_retriever.egg-info/requires.txt
+fda_data_retriever.egg-info/top_level.txt
+fda_device_apis/__init__.py
+fda_device_apis/fda_510k.py
+fda_device_apis/fda_classification.py
+fda_device_apis/fda_covid19serology.py
+fda_device_apis/fda_event.py
+fda_device_apis/fda_pma.py
+fda_device_apis/fda_recall.py
+fda_device_apis/fda_registrationlisting.py
+fda_device_apis/fda_udi.py
